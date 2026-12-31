@@ -35,3 +35,13 @@ libseccomp2-checker.sh
 .direnv
 source-stubs
 .envrc
+
+# Nix dev shell, direnv and local tooling
+flake.nix
+flake.lock
+.dictionary.txt
+renovate.json
+
+# Documentation and licensing
+*.md
+*.MD
